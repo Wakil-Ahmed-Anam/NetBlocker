@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Root Firewall</string>
+    <string name="app_icon_description">Application Icon</string>
+    <string name="block_wifi">Block WiFi</string>
+    <string name="block_mobile">Block Mobile Data</string>
+    <string name="network_status">Network Status</string>
+    <string name="checking_root_status">Checking root access status…</string>
+    <string name="search_apps_hint">Search apps by name or package…</string>
+    <string name="block_all">Block All</string>
+    <string name="allow_all">Allow All</string>
+    <string name="block_all_by_default">Select All (Block All)</string>
+    <string name="loading_applications_and_rules">Parsing installed applications &amp; rules…</string>
+    <string name="no_matching_applications_found">No matching applications found</string>
+    <string name="apply_firewall_rules">Apply Firewall Rules</string>
+</resources>
